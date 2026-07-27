@@ -1531,9 +1531,19 @@ form.addEventListener('submit',(ev)=>{
     form.querySelectorAll('[required]').forEach(f=>{if(!f.value)f.style.borderColor='var(--danger)';});
     return;
   }
-  // TODO: fetch('/twoj-endpoint',{method:'POST',body:new FormData(form)})
-  form.style.display='none';
-  document.getElementById('formSuccess').classList.add('show');
+  fetch('https://hooks.zapier.com/hooks/catch/14141805/44ep8y6/',{
+    method:'POST',mode:'no-cors',
+    body:new URLSearchParams({
+      imie:form.name.value,
+      telefon:form.phone.value,
+      email:form.email.value,
+      wiadomosc:form.msg?form.msg.value:'',
+      strona:location.href
+    })
+  }).finally(()=>{
+    form.style.display='none';
+    document.getElementById('formSuccess').classList.add('show');
+  });
 });
 form.querySelectorAll('input').forEach(f=>f.addEventListener('input',()=>f.style.borderColor=''));
 
