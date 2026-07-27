@@ -247,6 +247,10 @@ header.nav{position:fixed;top:0;left:0;right:0;z-index:100;transition:all .45s v
 .anat-line{fill:none;stroke:rgba(150,196,236,.45);stroke-width:1.4}
 .mlead{stroke:rgba(150,196,236,.4);stroke-width:1;stroke-dasharray:2 4;fill:none}
 .mdot{fill:rgba(150,196,236,.7)}
+.imp-lead{stroke:#7FE0FF;stroke-width:2;fill:none;stroke-linecap:round;stroke-dasharray:6 9;filter:drop-shadow(0 0 4px #7FE0FF);animation:impFlow 1.3s linear infinite}
+.imp-lbl{fill:#7FE0FF;font-size:10px;letter-spacing:0;filter:drop-shadow(0 0 4px rgba(127,224,255,.85));animation:impBlink 2.2s ease-in-out infinite}
+@keyframes impFlow{from{stroke-dashoffset:30}to{stroke-dashoffset:0}}
+@keyframes impBlink{0%,100%{opacity:1}50%{opacity:.4}}
 .mlbl{fill:var(--frost);font-family:var(--font-mono);font-size:11px;letter-spacing:.03em}
 .mlbl-s{fill:var(--muted-2);font-family:var(--font-mono);font-size:9px}
 .nrv{fill:none;stroke-width:2.2;stroke-linecap:round}
@@ -260,7 +264,7 @@ header.nav{position:fixed;top:0;left:0;right:0;z-index:100;transition:all .45s v
 .mech.s2 .sig.warm{opacity:1}
 .mech.s2 .sig{--dur:1.6s!important}
 .mech.s3 .sig.warm{opacity:0}
-@keyframes flow{from{stroke-dashoffset:315}to{stroke-dashoffset:0}}
+@keyframes flow{from{stroke-dashoffset:0}to{stroke-dashoffset:315}}
 .twig{fill:none;stroke-width:1.4;stroke-linecap:round;stroke:#3F9BD0;opacity:.75}
 .twig.w{stroke:#C77A52;opacity:0}.mech.s2 .twig.w{opacity:.75}
 .mech.s3 .twig.w{opacity:.3;stroke:rgba(150,196,236,.4)}
@@ -992,6 +996,11 @@ img,svg,video{max-width:100%}
           <line class="mlead" x1="150" y1="120" x2="150" y2="74"/><circle class="mdot" cx="150" cy="120" r="2"/>
           <text class="mlbl" x="150" y="66" text-anchor="middle">nerwy grzbietowe (L i P)</text>
           <text class="mlbl" x="512" y="248" text-anchor="middle">żołądź — rozgałęzienia czuciowe</text>
+          <line class="imp-lead" x1="614" y1="74" x2="594" y2="116"/>
+          <text class="imp-lbl mlbl" text-anchor="middle">
+            <tspan x="635" y="52">impulsy</tspan>
+            <tspan x="635" y="67">przyjemności</tspan>
+          </text>
         </svg>
       </div>
       <div class="cap">
