@@ -5,6 +5,32 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>KRIOFIX® — Krioanalgezja w leczeniu wytrysku przedwczesnego | Klinika dla Mężczyzn</title>
 <meta name="description" content="KRIOFIX® to zabieg krioanalgezji, który wycisza nadreaktywne nerwy prącia i wydłuża stosunek. Bez tabletek, bez utraty czucia, w pełni odwracalnie. Konsultacja w Warszawie.">
+<link rel="canonical" href="https://kriofix.turbourolog.pl/">
+
+<!-- Favicon -->
+<link rel="icon" type="image/svg+xml" href="favicon.svg">
+<link rel="alternate icon" type="image/png" href="favicon-32.png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<meta name="theme-color" content="#0E1A2E">
+
+<!-- Open Graph / podgląd linku (Meta, LinkedIn) -->
+<meta property="og:type" content="website">
+<meta property="og:locale" content="pl_PL">
+<meta property="og:url" content="https://kriofix.turbourolog.pl/">
+<meta property="og:site_name" content="KRIOFIX®">
+<meta property="og:title" content="KRIOFIX® — przejmij kontrolę nad czasem zbliżenia">
+<meta property="og:description" content="Krioanalgezja, która wycisza nadreaktywne nerwy prącia i wydłuża stosunek. Bez tabletek, bez utraty czucia, w pełni odwracalnie. Konsultacja w Warszawie.">
+<meta property="og:image" content="https://kriofix.turbourolog.pl/og-image.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="KRIOFIX® — krioanalgezja w leczeniu wytrysku przedwczesnego">
+
+<!-- Twitter/X card -->
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="KRIOFIX® — przejmij kontrolę nad czasem zbliżenia">
+<meta name="twitter:description" content="Krioanalgezja, która wydłuża stosunek. Bez tabletek, bez utraty czucia, w pełni odwracalnie.">
+<meta name="twitter:image" content="https://kriofix.turbourolog.pl/og-image.jpg">
+
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300..700;1,9..144,300..600&family=Hanken+Grotesk:wght@300..800&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
@@ -465,6 +491,12 @@ header.nav{position:fixed;top:0;left:0;right:0;z-index:100;transition:all .45s v
 .hp{position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden}
 .form-foot{font-size:.8rem;color:var(--muted-2);margin-top:14px;line-height:1.5}
 .form-foot a{color:var(--cryo)}
+.consent{display:flex;gap:11px;align-items:flex-start;font-size:.82rem;line-height:1.5;color:var(--muted);margin:4px 0 18px;cursor:pointer}
+.consent input{appearance:none;-webkit-appearance:none;flex:0 0 auto;width:20px;height:20px;margin-top:1px;border:1.5px solid var(--line-2);border-radius:5px;background:transparent;cursor:pointer;transition:border-color .25s,background .25s;position:relative}
+.consent input:checked{background:var(--cryo);border-color:var(--cryo)}
+.consent input:checked::after{content:"";position:absolute;left:6px;top:2px;width:5px;height:10px;border:solid var(--ink);border-width:0 2px 2px 0;transform:rotate(45deg)}
+.consent input.err{border-color:var(--danger)}
+.consent a{color:var(--cryo);text-decoration:underline}
 .form-success{display:none;text-align:center;padding:40px 20px}
 .form-success.show{display:block;animation:fadeUp .6s var(--ease)}
 @keyframes fadeUp{from{opacity:0;transform:translateY(16px)}to{opacity:1;transform:none}}
@@ -488,6 +520,7 @@ footer{border-top:1px solid var(--line);margin-top:clamp(60px,10vh,120px);paddin
 .foot-map iframe{width:100%;height:100%;border:0;filter:grayscale(.4) invert(.9) hue-rotate(170deg) contrast(.9)}
 .foot-bottom{border-top:1px solid var(--line);padding-top:26px;display:flex;justify-content:space-between;flex-wrap:wrap;gap:16px;align-items:center}
 .foot-bottom p{font-size:.82rem;color:var(--muted-2)}
+.foot-legal a{color:var(--cryo);text-decoration:underline}
 .foot-disclaimer{font-size:.78rem;color:var(--muted-2);max-width:60ch;margin-top:18px;line-height:1.6}
 
 /* ---------- responsive ---------- */
@@ -822,7 +855,7 @@ img,svg,video{max-width:100%}
       <div class="hero-text">
         <span class="eyebrow reveal in">KRIOFIX® · Krioanalgezja w urologii</span>
         <h1 class="reveal in d1">Przejmij kontrolę nad <span class="cryo-word serif-it">czasem</span> zbliżenia.</h1>
-        <p class="lead reveal in d2">KRIOFIX® to zbaieg, który wycisza nadaktywne nerwy prącia, dzięki czemu wydłuża stosunek kilkukrotnie. Bez brania tabletek, bez żeli oraz bez utraty czucia podczas zbliżenia.</p>
+        <p class="lead reveal in d2">KRIOFIX® to zabieg, który wycisza nadaktywne nerwy prącia, dzięki czemu wydłuża stosunek kilkukrotnie. Bez brania tabletek, bez żeli oraz bez utraty czucia podczas zbliżenia.</p>
         <div class="hero-cta reveal in d3">
           <a href="#kontakt" class="btn btn-primary btn-lg">Umów konsultację
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
@@ -1193,7 +1226,7 @@ img,svg,video{max-width:100%}
     <div class="expert-grid">
       <div class="portrait reveal">
         <!-- Podmień src na finalne zdjęcie. Jeśli plik się nie wczyta, pokaże się elegancki fallback. -->
-        <img src="https://kriofix.pl/drnb1.png" alt="Dr Anna Bonder-Nowicka" onerror="this.classList.add('img-failed')">
+        <img src="drnb1.png" alt="Dr Anna Bonder-Nowicka" onerror="this.classList.add('img-failed')">
         <div class="fallback"><div><span class="ini">ABN</span><small>DR ANNA BONDER-NOWICKA</small></div></div>
         <div class="badge"><b>Dr Anna Bonder-Nowicka</b></div>
       </div>
@@ -1377,9 +1410,13 @@ img,svg,video{max-width:100%}
           </div>
           <!-- honeypot anti-spam, nie wypełniać -->
           <div class="hp"><label>Nie wypełniaj tego pola<input type="text" name="website" tabindex="-1" autocomplete="off"></label></div>
+          <label class="consent" for="consent">
+            <input type="checkbox" id="consent" name="consent" required>
+            <span>Wyrażam zgodę na przetwarzanie moich danych osobowych, w tym danych dotyczących zdrowia, w celu kontaktu i umówienia konsultacji. Zapoznałem/am się z <a href="https://turbourolog.pl/doc/polityka_prywatnosci_i_plikow_cookies.pdf" target="_blank" rel="noopener">polityką prywatności</a>.</span>
+          </label>
           <button type="submit" class="btn btn-primary btn-lg" style="width:100%;justify-content:center">Wyślij zapytanie
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m22 2-7 20-4-9-9-4Z"/><path d="M22 2 11 13"/></svg></button>
-          <p class="form-foot">Wysyłając formularz, zgadzasz się na kontakt w sprawie konsultacji. Twoje dane traktujemy poufnie.</p>
+          <p class="form-foot">Twoje dane traktujemy poufnie i wykorzystujemy wyłącznie do kontaktu w sprawie konsultacji.</p>
         </form>
         <div class="form-success" id="formSuccess">
           <div class="ok"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 6 9 17l-5-5"/></svg></div>
@@ -1412,7 +1449,7 @@ img,svg,video{max-width:100%}
     </div>
     <div class="foot-bottom">
       <p>KRIOFIX® jest zastrzeżoną marką Kliniki dla Mężczyzn · VEDI Clinic · 2026</p>
-      <p>Projekt strony: KRIOFIX®</p>
+      <p class="foot-legal"><a href="https://turbourolog.pl/doc/polityka_prywatnosci_i_plikow_cookies.pdf" target="_blank" rel="noopener">Polityka prywatności</a></p>
     </div>
     <p class="foot-disclaimer">Treści na tej stronie mają charakter informacyjny i nie zastępują konsultacji lekarskiej. O kwalifikacji do zabiegu, jego przebiegu oraz możliwych przeciwwskazaniach decyduje lekarz podczas wizyty. Indywidualne efekty leczenia mogą się różnić.</p>
   </div>
@@ -1528,7 +1565,11 @@ form.addEventListener('submit',(ev)=>{
   ev.preventDefault();
   if(form.website.value)return; // honeypot
   if(!form.name.value||!form.phone.value||!form.email.value){
-    form.querySelectorAll('[required]').forEach(f=>{if(!f.value)f.style.borderColor='var(--danger)';});
+    form.querySelectorAll('input[required],textarea[required]').forEach(f=>{if(!f.value)f.style.borderColor='var(--danger)';});
+    return;
+  }
+  if(!form.consent.checked){
+    form.consent.classList.add('err');
     return;
   }
   fetch('https://hooks.zapier.com/hooks/catch/14141805/44ep8y6/',{
@@ -1546,6 +1587,7 @@ form.addEventListener('submit',(ev)=>{
   });
 });
 form.querySelectorAll('input').forEach(f=>f.addEventListener('input',()=>f.style.borderColor=''));
+form.consent.addEventListener('change',()=>form.consent.classList.remove('err'));
 
 /* ---------- Lenis (płynne przewijanie) + GSAP ScrollTrigger ---------- */
 (function(){
